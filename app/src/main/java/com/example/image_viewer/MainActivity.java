@@ -11,6 +11,7 @@ import androidx.core.content.ContextCompat;
 
 public class MainActivity extends AppCompatActivity {
 
+    // Gallery images, in display order.
     private final int[] images = {
             R.drawable.image_01,
             R.drawable.image_02,
@@ -51,6 +52,7 @@ public class MainActivity extends AppCompatActivity {
         showImage();
     }
 
+    // Renders the current image and refreshes counter, dots and button state.
     private void showImage() {
         imageView.setImageResource(images[currentIndex]);
         updateIndicator();
@@ -71,6 +73,7 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
+    // Disables Previous on the first image and Next on the last one.
     private void updateButtonState() {
         boolean hasPrevious = currentIndex > 0;
         boolean hasNext = currentIndex < images.length - 1;
@@ -85,6 +88,7 @@ public class MainActivity extends AppCompatActivity {
         btnNext.setTextColor(ContextCompat.getColor(this, hasNext ? R.color.white : R.color.grey_text));
     }
 
+    // Updates the "x / 5" counter and highlights the active dot.
     private void updateIndicator() {
         textCounter.setText(getString(R.string.image_counter_format, currentIndex + 1, images.length));
 
