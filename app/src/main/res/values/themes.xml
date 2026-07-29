@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Image_viewer" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/coral_red</item>
+        <item name="colorPrimaryDark">@android:color/black</item>
+        <item name="colorAccent">@color/coral_red</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <style name="Theme.Image_viewer" parent="Base.Theme.Image_viewer" />
+</resources>

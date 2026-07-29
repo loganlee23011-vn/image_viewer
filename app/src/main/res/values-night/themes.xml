@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Force the light design regardless of system dark mode, per spec. -->
+    <style name="Base.Theme.Image_viewer" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/coral_red</item>
+        <item name="colorPrimaryDark">@color/coral_red</item>
+        <item name="colorAccent">@color/coral_red</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>
